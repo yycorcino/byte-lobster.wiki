@@ -2,8 +2,19 @@ Getting started with the Chrome extension is quick and easy. Simply download and
 
 ### Installation Options
 
-- [ Firefox Add-ons ↗︎](https://github.com/yycorcino/byte-lobster/wiki/FireFox-Installation)
-- [ Chrome Web Store ↗︎](https://github.com/yycorcino/byte-lobster/wiki/Chrome-Web-Store-Installation)
-- [ Microsoft Edge Add-ons ↗︎](https://github.com/yycorcino/byte-lobster/wiki/Microsoft-Edge-Installation)
-- [ Opera Add-ons ↗︎](https://github.com/yycorcino/byte-lobster/wiki/Opera-Installation)
-- [ Source (for Developers) ↗︎](https://github.com/yycorcino/byte-lobster/wiki/Source-(GitHub)-Installation)
+- [ Firefox Add-ons ↗︎](#firefox-installation)
+- [ Chrome Web Store ↗︎](#chrome-web-store-installation)
+- [ Microsoft Edge Add-ons ↗︎](#microsoft-edge-installation)
+- [ Opera Add-ons ↗︎](#opera-installation)
+- [ Source (for Developers) ↗︎](#source-github-installation)
+
+# Firefox Installation
+
+# Chrome Web Store Installation
+
+# Microsoft Edge Installation
+
+# Opera Installation
+
+# Source (GitHub) Installation
+ 
