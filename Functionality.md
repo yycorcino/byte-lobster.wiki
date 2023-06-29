@@ -10,6 +10,6 @@ With just a click, you can save your code directly as a text file. This feature 
 When working on web-based coding projects, it's essential to preserve your code snippets when you want to refresh to page to clear memory, registers, and everything other than your code. This extension allows you to retain your code on manual reloads, ensuring seamless development when wanting to restart the current environment.
 
 4. **Setting Default Download File Name**: 
-To streamline your workflow, the extension includes a default file naming feature. When saving your code to a file, the extension default name is "assembly". In the secondary tab, you can set the the default name, so whenever you save text you have a choose name for the code.
+To streamline your workflow, the extension includes a default file naming feature. When saving your code to a file, the extension default name is "assembly". In the secondary tab, you have the ability to set a default name, allowing you to conveniently choose a name for your code whenever you save it.
 
 These powerful functionalities of the Chrome extension enhance your coding productivity, offering convenience and efficiency while working on your projects.
