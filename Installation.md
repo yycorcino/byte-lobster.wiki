@@ -1,0 +1,1 @@
+Getting started with the Chrome extension is quick and easy. Simply download and click to install, and you'll be up and ready to go. For developers looking to explore, I offer the source code, so locally you can edit to your needs. Experience the convenience and efficiency it brings!
