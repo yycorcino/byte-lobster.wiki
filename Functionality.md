@@ -20,4 +20,7 @@ When working on web-based coding projects, it's essential to preserve your code 
 4. **Setting Default Download File Name**: 
 To streamline your workflow, the extension includes a default file naming feature. When saving your code to a file, the extension default name is "assembly". In the secondary tab, you have the ability to set a default name, allowing you to conveniently choose a name for your code whenever you save it.
 
+4. **Bookmark**: [Learn More Here](/[Bookmarks](https://github.com/yycorcino/byte-lobster/wiki/Bookmarks)).
+
+
 These powerful functionalities of the Chrome extension enhance your coding productivity, offering convenience and efficiency while working on your projects.
