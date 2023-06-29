@@ -5,3 +5,7 @@
   - [Microsoft Edge add-ons](./Microsoft-Edge-Installation)
   - [Opera](./Opera-Installation)
   - [Source (for Developers)](./Source-(GitHub)-Installation)
+- [Functionality](./Functionality)
+  - [Actions](./Actions)
+  - [Bookmarks](./Bookmarks)
+  
