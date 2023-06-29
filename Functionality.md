@@ -1,7 +1,7 @@
 Byte Lobster Chrome extension offers several powerful functionalities to enhance your assembly coding experience. With this extension, you can perform the following actions:
 
 1. **Reset General Purpose Registers**: 
-This extension provides a convenient way to reset general-purpose registers(r0-r12). Whether you're debugging or experimenting with code, easily clear the registers to start with a clean slate, ensuring accurate and reliable execution. And forget about pressing into the registers and manually inputting 0's.
+This buttons provides a convenient way to reset general-purpose registers(r0-r12). Whether you're debugging or experimenting with code, easily clear the registers to start with a clean slate, ensuring accurate and reliable execution. And forget about pressing into the registers and manually inputting 0's.
 
 2. **Save Code to Text File**:
 With just a click, you can save your code directly as a text file. This feature enables you to maintain a local copy of your code, facilitating version control, sharing, or offline access. Effortlessly export your work for collaboration.
