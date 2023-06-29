@@ -1,5 +1,3 @@
-**Functionality Page: Chrome Extension Actions**
-
 Byte Lobster Chrome extension offers several powerful functionalities to enhance your assembly coding experience. With this extension, you can perform the following actions:
 
 1. **Reset General Purpose Registers**: 
