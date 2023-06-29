@@ -8,4 +8,5 @@
 - [Functionality](./Functionality)
   - [Actions](./Actions)
   - [Bookmarks](./Bookmarks)
+      - [Adding A Bookmark](./Bookmarks#adding-a-new-bookmark)
   
