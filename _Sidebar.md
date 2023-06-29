@@ -1,0 +1,7 @@
+- [[Wiki Home|Home]]
+- [Installation](./Installation)
+  - [FireFox Add-ons](./Firefox-Installation)
+  - [Chrome Web Store](./Chrome-Web-Store-Installation)
+  - [Microsoft Edge add-ons](./Microsoft-Edge-Installation)
+  - [Opera](./Opera-Installation)
+  - [Source (for Developers)](./Source-(GitHub)-Installation)
