@@ -10,11 +10,31 @@ Getting started with the Chrome extension is quick and easy. Simply download and
 
 # Firefox Installation
 
+This wiki heading is currently under development. Please check back later for updates and comprehensive documentation.
+
+Thank you for your patience!
+
 # Chrome Web Store Installation
+
+This wiki heading is currently under development. Please check back later for updates and comprehensive documentation.
+
+Thank you for your patience!
 
 # Microsoft Edge Installation
 
+This wiki heading is currently under development. Please check back later for updates and comprehensive documentation.
+
+Thank you for your patience!
+
 # Opera Installation
 
+This wiki heading is currently under development. Please check back later for updates and comprehensive documentation.
+
+Thank you for your patience!
+
 # Source (GitHub) Installation
+
+This wiki heading is currently under development. Please check back later for updates and comprehensive documentation.
+
+Thank you for your patience!
  
