@@ -1,9 +1,12 @@
 Byte Lobster Chrome extension offers several powerful functionalities to enhance your assembly coding experience. With this extension, you can perform the following actions:
 
-<div width="600" height="150"style="display: flex; align-items: center;">
-  <img width="300" height="150" src="https://github.com/yycorcino/byte-lobster/blob/media/chrome-ext-img1.png"/>
-  <img width="300" height="150" src="https://github.com/yycorcino/byte-lobster/blob/media/chrome-ext-img2.png"/>
+<div align="center">
+  <div width="600" height="150"style="display: flex; align-items: center;">
+    <img width="300" height="150" src="https://github.com/yycorcino/byte-lobster/blob/media/chrome-ext-img1.png"/>
+    <img width="300" height="150" src="https://github.com/yycorcino/byte-lobster/blob/media/chrome-ext-img2.png"/>
+  </div>
 </div>
+
 
 1. **Reset General Purpose Registers**: 
 This buttons provides a convenient way to reset general-purpose registers (r0-r12). Whether you're debugging or experimenting with code, easily clear the registers to start with a clean slate, ensuring accurate and reliable execution. And forget about pressing into the registers and manually inputting 0's.
