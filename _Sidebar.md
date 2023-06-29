@@ -7,7 +7,7 @@
   - [Source (for Developers)](./Installation#source-github-installation)
 - [Functionality](./Functionality)
   - [Actions](./Actions)
-      - [Rest General Purpose Registers](./Actions#rest-general-purpose-registers)
+      - [Reset General Purpose Registers](./Actions#reset-general-purpose-registers)
       - [Save Code to Text File](./Actions#save-code-to-text-file)
       - [Keep Code and Refresh](./Actions#keep-code-and-refresh)
       - [Default File Name](./Actions#default-file-name)
