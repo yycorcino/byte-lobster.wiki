@@ -14,5 +14,4 @@
   - [Bookmarks](./Bookmarks)
       - [Adding A Bookmark](./Bookmarks#adding-a-new-bookmark)
       - [Bookmark Control Elements](./Bookmarks#bookmark-control-elements)
-
   - [Command Shortcuts](./Command-Shortcuts)
